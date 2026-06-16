@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+generated-agent-skills/
+abi-report.md
+report.json

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pharos ABI-to-Agent Generator"
+  short_description: "Generate agent skills from ABI"
+  default_prompt: "Use $pharos-abi-to-agent-skill-generator to analyze a Pharos contract ABI and generate an agent-ready skill."
